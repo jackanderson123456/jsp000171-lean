@@ -1,0 +1,46 @@
+{
+  "Erdos176Detect.lean": {
+    "generated": "3ff506c4208baf0c67858c9ed1880e3a690610e782635eaefec4351f8c2cc47c",
+    "source": "3ff506c4208baf0c67858c9ed1880e3a690610e782635eaefec4351f8c2cc47c"
+  },
+  "Erdos176Expansion.lean": {
+    "generated": "400f4786ceadf955e24f4cffc4e85f75a51d9a20e5187fbf0b5530f327b4e82b",
+    "source": "400f4786ceadf955e24f4cffc4e85f75a51d9a20e5187fbf0b5530f327b4e82b"
+  },
+  "Erdos176Labels.lean": {
+    "generated": "0933a59eaf43692216c8425f50933b7b6b24a297a82197a37b547958520d54d3",
+    "source": "0933a59eaf43692216c8425f50933b7b6b24a297a82197a37b547958520d54d3"
+  },
+  "Erdos176Measurements.lean": {
+    "generated": "ce9a879747677c275708a46eaad0eaae3e3724c814913eb5565544256007dffa",
+    "source": "ce9a879747677c275708a46eaad0eaae3e3724c814913eb5565544256007dffa"
+  },
+  "Erdos176Moments.lean": {
+    "generated": "ca3791d7e83ef459d9c435063005025eeadc13d4726bc0e05fc4ea24597f0965",
+    "source": "e4a0f292b98c20ccd44ed5d417da2a95af668d945426b15f8d1325428ceb42ef"
+  },
+  "Erdos176Patterns.lean": {
+    "generated": "d07bd44dcf5c0b8e361e97d199efb177e7143b50fcd7aea03b7e95d81c79871b",
+    "source": "804d39e9c77d05530299a91b9aa6ec50afb41a055afc65a29f05f6377e79e5a8"
+  },
+  "Erdos176Proportional.lean": {
+    "generated": "e5309ca0c66fb64801cf6ee31aa0c3e2aac81e6859b8aa906dcba66922b18575",
+    "source": "e5309ca0c66fb64801cf6ee31aa0c3e2aac81e6859b8aa906dcba66922b18575"
+  },
+  "Erdos176Quadratic.lean": {
+    "generated": "b8ca01fe2e5ed0c80210e941bbfe65667466220d17f99652cc15993f92d015df",
+    "source": "b8ca01fe2e5ed0c80210e941bbfe65667466220d17f99652cc15993f92d015df"
+  },
+  "Erdos176Rigid.lean": {
+    "generated": "fce88525849ee24fff748b9e692b87af10c82b5e10eaa2bb759687091b7a2607",
+    "source": "fce88525849ee24fff748b9e692b87af10c82b5e10eaa2bb759687091b7a2607"
+  },
+  "Erdos176Threshold.lean": {
+    "generated": "2224153bd146473f4daba25ca85ac6d893fd984274a0b88350b78d1764a8b9c6",
+    "source": "2224153bd146473f4daba25ca85ac6d893fd984274a0b88350b78d1764a8b9c6"
+  },
+  "Erdos176Words.lean": {
+    "generated": "073b9cbfa0408242645d4279086d5b6b2328af1de5fe4aae439254aa867d3c8a",
+    "source": "073b9cbfa0408242645d4279086d5b6b2328af1de5fe4aae439254aa867d3c8a"
+  }
+}
